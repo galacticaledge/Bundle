@@ -37,7 +37,7 @@ The program, `bundle-runner` (Bundle/Bundle-Runner) is the thin loader that look
 ## Building a bundle
 To build a bundle, run `bundle-maker` in the following format:
 
-`builder-builder build [path to binary] --name [name] --icon [path to icon] (optional) --isolate (optional)`
+`builder-builder build [path to binary] --name [name] --icon [path to icon] (optional) --isolate (optional) --copy-dir [path to directory] (optional)`
 
 `--isolate` will use bwrap to run the application in its own namespace. It is good for applications that benefit from isolation.
 
